@@ -227,7 +227,7 @@ This project is licensed under the UNLICENSED license.
 
 ## 👤 Author
 
-Your Name
+Elvis Barjami
 
 ---
 
